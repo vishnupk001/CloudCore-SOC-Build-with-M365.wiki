@@ -1,3 +1,25 @@
+# CloudCore SOC Build with M365
+
 CloudCore SOC Build with M365 is a showcase of my end-to-end design and implementation of a secure, cloud-centric organization using the Microsoft 365 ecosystem. This project demonstrates my ability to plan, deploy, and manage a full-stack security architecture—from tenant setup to a fully integrated Security Operations Center (SOC) with automation.
 
 It reflects hands-on experience with enterprise-grade Microsoft technologies, cloud security best practices, and Infrastructure as Code (IaC) with GitHub and Terraform.
+
+## Table of Contents
+
+1. [Introduction](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/Introduction)
+2. [Domain and Tenant Setup](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/Domain-and-Tenant-Setup)
+3. [License Management](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/License-Management)
+4. [User and Group Policies](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/User-and-Group-Policies)
+5. [Autopilot Onboarding](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/Autopilot-Onboarding)
+6. [SIEM and Automation](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/SIEM-and-Automation)
+7. [SOAR Playbook Setup](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/SOAR-Playbook-Setup)
+
+
+## Objectives
+- Secure device onboarding using Autopilot.
+- Apply CIS benchmarked security policies via Intune.
+- Integrate Microsoft Defender for Endpoint.
+- Set up SIEM using Azure Sentinel.
+- Automate security operations using SOAR playbooks.
+
+
