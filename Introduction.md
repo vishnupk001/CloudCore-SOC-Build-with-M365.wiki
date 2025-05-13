@@ -1,4 +1,4 @@
-## Introduction
+
 
 Welcome to CloudCore SOC Build with M365, a comprehensive showcase of designing, implementing, and automating a secure, cloud-based organization leveraging the Microsoft 365 ecosystem. This project exemplifies my expertise in building a full-stack security architecture, from initial tenant setup to deploying a fully integrated Security Operations Center (SOC) with advanced automation capabilities.
 
