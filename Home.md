@@ -11,9 +11,10 @@ It reflects hands-on experience with enterprise-grade Microsoft technologies, cl
 3. [License Management](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/License-Management)
 4. [User and Group Management](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/User-and-Group-Management)
 5. [CIS benchmarked policies (baseline policies)](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/CIS-Benchmark-Policies)
-6. [Autopilot Onboarding](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/Autopilot-Onboarding)
-7. [SIEM and Automation](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/SIEM-and-Automation)
-8. [SOAR Playbook Setup](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/SOAR-Playbook-Setup)
+6. [Windows Autopilot](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/Windows-Autopilot)
+7. [Autopilot Onboarding](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/Autopilot-Onboarding)
+8. [SIEM and Automation](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/SIEM-and-Automation)
+9. [SOAR Playbook Setup](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/SOAR-Playbook-Setup)
 
 
 ## Objectives
