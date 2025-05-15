@@ -46,3 +46,11 @@ Once the configuration is complete, Terraform is initialized and run to automate
 The result is a robust, automated SIEM setup with Azure Sentinel at its core, enabling efficient log monitoring, alerting, and incident management.
 
 ![Terraform Run](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/blob/main/images/21_terraform_run.png)
+
+## Initialized Azure Sentinel
+After completing the configuration and automation setup, Azure Sentinel was initialized as the final step. Terraform executed the deployment scripts, setting up Azure Sentinel along with the necessary components and integrations for log monitoring and alerting.
+
+The initialization process involved applying the Terraform scripts, which automatically provisioned the resources and configured Azure Sentinel as specified. This automated approach ensured that the SIEM environment was ready for efficient log management and alerting with minimal manual intervention.
+
+![Azure Sentinel](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/blob/main/images/22_Azure%20sentinel.png)
+
