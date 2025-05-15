@@ -16,6 +16,7 @@ It reflects hands-on experience with enterprise-grade Microsoft technologies, cl
 8. [Defender for Microsoft Office 365 Setup](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/Defender-for-Microsoft-Office-365-Setup)
 9. [Secured Entra Access](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/Secured-Entra-Access)
 8. [SIEM and Automation](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/SIEM-and-Automation)
+9. [Configured Azure Sentinel](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/Configured-Azure-Sentinel)
 9. [SOAR Playbook Setup](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/SOAR-Playbook-Setup)
 
 
