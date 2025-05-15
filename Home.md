@@ -17,7 +17,7 @@ It reflects hands-on experience with enterprise-grade Microsoft technologies, cl
 9. [Secured Entra Access](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/Secured-Entra-Access)
 10. [SIEM and Automation](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/SIEM-and-Automation)
 11. [Configured Azure Sentinel](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/Configured-Azure-Sentinel)
-12. [Setting Up Virtual Machines (VMs) Using GitHub and Terraform](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/Setting-Up-Virtual-Machines)
+12. [Setting Up Virtual Machines (VMs) Using GitHub and Terraform](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/Setting-Up-Virtual-Machines-(VMs)-Using-GitHub-and-Terraform)
 9. [SOAR Playbook Setup](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/wiki/SOAR-Playbook-Setup)
 
 
