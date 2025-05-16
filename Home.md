@@ -1,4 +1,6 @@
-![Cover Image](https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/raw/main/images/cover.jpg)
+<p align="center">
+  <img src="https://github.com/vishnupk001/CloudCore-SOC-Build-with-M365/raw/main/images/cover.jpg" alt="Cover" width="900">
+</p>
 
 
 # CloudCore SOC Build with M365
